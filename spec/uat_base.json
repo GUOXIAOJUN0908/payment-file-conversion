@@ -1,0 +1,37 @@
+{
+ "A": {
+  "PayRef": "HCSG20261230INV09001",
+  "ValueDate": "2026-12-30",
+  "DebitAcct": "0010001001",
+  "Ccy": "SGD",
+  "Amount": "12500.00",
+  "BenefName": "Lion Bay Packaging Pte Ltd",
+  "BenefAcct": "123-456789-0",
+  "BenefBankBIC": "AAAASGSG",
+  "BenefAddr": "10 Harbour Road",
+  "BenefCity": "Singapore",
+  "BenefCtry": "SG",
+  "Charges": "",
+  "Priority": "NORMAL",
+  "Purpose": "GOODS",
+  "InvoiceRef": "INV 88123"
+ },
+ "B": {
+  "付款编号": "SHHC20261230FK9001",
+  "付款日期": "2026/12/30",
+  "付款账号": "0010003003",
+  "币种": "人民币",
+  "金额": "12,500.00",
+  "收款人中文名称": "上海云枫贸易有限公司",
+  "收款人英文名称": "SHANGHAI YUNFENG TRADING CO LTD",
+  "收款人账号": "6222 0012 3456 7890",
+  "收款银行BIC": "BBBBCNSH",
+  "收款人地址": "88 Century Avenue",
+  "城市": "Shanghai",
+  "国家": "中国",
+  "费用承担": "共同",
+  "加急": "否",
+  "付款用途": "货物贸易",
+  "发票号": "2026-118"
+ }
+}

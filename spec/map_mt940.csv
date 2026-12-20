@@ -1,0 +1,16 @@
+id,source_path,target_field,format,rule,example_target,requirement
+D01,Stmt/Id,20,16x,Last 16 characters.,:20:ST2026123000011,R15
+D02,Stmt/Acct/Id/Othr/Id,25,35x,Copied.,:25:0010001001,R15
+D03,Stmt/ElctrncSeqNb,28C,5n/5n,Statement number / page 1.,:28C:00001/001,R15
+D04,Stmt/Bal[Tp=OPBD],60F,1!a6!n3!a15d,"C or D, date, currency, amount with a decimal comma.",":60F:C261230SGD5000000,00",R15
+D05,"Ntry/ValDt/Dt, Ntry/BookgDt/Dt","61, dates",6!n4!n,"Value date YYMMDD, then booking date MMDD.",:61:2612301230,R15
+D06,"Ntry/CdtDbtInd, Ntry/RvslInd","61, mark",2a,"DBIT = D, CRDT = C; with a reversal RC or RD.",D,R15
+D07,Ntry/Amt,"61, amount",15d,"Decimal comma, always present; no thousands separators. JPY 5000 = 5000,","12500,00",R15
+D08,Ntry/BkTxCd/Domn/Fmly/SubFmlyCd,"61, type",1!a3!c,"CHRG = NCHG, all others NTRF.",NTRF,R15
+D09,NtryDtls/TxDtls/Refs/EndToEndId,"61, reference",16x,Up to 16 characters are copied. Longer references are NOT cut: NONREF is sent and the full reference goes to field 86.,NONREF,R16
+D10,Ntry/AcctSvcrRef,"61, bank reference",//16x,Copied.,//BK0000000012,R15
+D11,NtryDtls/TxDtls/Refs/EndToEndId,"86, /EREF/",6*65x,"Full reference, up to 35 characters.",/EREF/HCSG20261230INV00012,R16
+D12,NtryDtls/TxDtls/RltdPties/Cdtr or Dbtr/Pty/Nm,"86, /NAME/",6*65x,Name of the other party.,/NAME/MULLER AND SOHNE,R15
+D13,NtryDtls/TxDtls/RmtInf/Ustrd,"86, /REMI/",6*65x,Remittance text. Cut at the end of line 6.,/REMI/INV 88123,R15
+D14,Stmt/Bal[Tp=CLBD],62F,1!a6!n3!a15d,As field 60F.,":62F:C261230SGD4915790,00",R15
+D15,Stmt/Bal[Tp=CLAV],64,1!a6!n3!a15d,As field 60F; left out when the bank does not send it.,":64:C261230SGD4915790,00",R15

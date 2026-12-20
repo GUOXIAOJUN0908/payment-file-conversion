@@ -1,0 +1,35 @@
+id,source_field_a,source_field_b,target_path,status,format,rule,example_a,example_b,example_target,codes,requirement
+M01,(generated),(generated),CstmrCdtTrfInitn/GrpHdr/MsgId,M,Max 35,Customer id + submission date and time + source letter.,,,HCSG202612301030A,,R04
+M02,(generated),(generated),CstmrCdtTrfInitn/GrpHdr/CreDtTm,M,ISO date-time,"Submission time, Singapore.",,,2026-12-30T10:30:00,,R04
+M03,(calculated),(calculated),CstmrCdtTrfInitn/GrpHdr/NbOfTxs,M,Number,Number of accepted payments in the file.,,,29,,R04
+M04,(calculated),(calculated),CstmrCdtTrfInitn/GrpHdr/CtrlSum,M,Decimal,"Sum of all amounts, regardless of currency.",,,2409918.30,,R04
+M05,(bank profile),(bank profile),CstmrCdtTrfInitn/GrpHdr/InitgPty/Nm,M,Max 140,Customer name registered with the bank.,,,HARBOUR COMPONENTS PTE LTD,,R04
+M06,(bank profile),(bank profile),CstmrCdtTrfInitn/GrpHdr/InitgPty/Id/OrgId/Othr/Id,M,Max 35,Customer id given by the bank.,,,HCSG,,R04
+M07,(generated),(generated),CstmrCdtTrfInitn/PmtInf/PmtInfId,M,Max 35,"MsgId + running number. One block per debit account, payment type and execution date.",,,HCSG202612301030A-001,,R04
+M08,(constant),(constant),CstmrCdtTrfInitn/PmtInf/PmtMtd,M,Code,Always TRF.,,,TRF,,R04
+M09,(constant),(constant),CstmrCdtTrfInitn/PmtInf/BtchBookg,M,true / false,"Always false: one statement entry per payment, so the ERP can match each one.",,,false,,R16
+M10,(calculated),(calculated),CstmrCdtTrfInitn/PmtInf/NbOfTxs,M,Number,Payments in the block.,,,2,,R04
+M11,(calculated),(calculated),CstmrCdtTrfInitn/PmtInf/CtrlSum,M,Decimal,Sum of the block.,,,41871.42,,R04
+M12,"Priority, Amount, BenefBankBIC","加急, 金额, 收款银行BIC",CstmrCdtTrfInitn/PmtInf/PmtTpInf/InstrPrty,C,Code,HIGH for RTGS. Not sent for the other types.,URGENT,是,HIGH,,R05
+M13,"Priority, Amount, BenefBankBIC","加急, 金额, 收款银行BIC",CstmrCdtTrfInitn/PmtInf/PmtTpInf/SvcLvl/Cd,C,Code,"URNS for FAST, URGP for RTGS. Not sent for GIRO and TT.",URGENT,是,URNS,,R05
+M14,Purpose,付款用途,CstmrCdtTrfInitn/PmtInf/PmtTpInf/CtgyPurp/Cd,C,Code,SALA for payroll in SGD. Payroll is kept in its own block.,SALARY,工资,SALA,,R05
+M15,Purpose,付款用途,CstmrCdtTrfInitn/PmtInf/PmtTpInf/CtgyPurp/Prtry,C,Code,OTHR for SGD payments inside Singapore that are not payroll.,GOODS,货物贸易,OTHR,,R05
+M16,ValueDate,付款日期,CstmrCdtTrfInitn/PmtInf/ReqdExctnDt/Dt,M,YYYY-MM-DD,Execution date after the value-date rules (sheet 'Value dates').,2026-12-31,2026年12月31日,2026-12-31,"E12, W01","R07, R08"
+M17,(bank profile),(bank profile),CstmrCdtTrfInitn/PmtInf/Dbtr/Nm,M,Max 140,Customer name registered with the bank.,,,HARBOUR COMPONENTS PTE LTD,,R04
+M18,DebitAcct,付款账号,CstmrCdtTrfInitn/PmtInf/DbtrAcct/Id/Othr/Id,M,Max 34,Must be one of the customer's accounts.,0010001001,0010003003,0010001001,"E01, E08","R01, R02"
+M19,Ccy,币种,CstmrCdtTrfInitn/PmtInf/DbtrAcct/Ccy,M,ISO 4217,Currency of the debit account. Must equal the payment currency (phase 1).,SGD,人民币,CNY,"E03, E13",R19
+M20,(bank profile),(bank profile),CstmrCdtTrfInitn/PmtInf/DbtrAgt/FinInstnId/BICFI,M,"BIC, 11",The bank's own BIC.,,,EXMPSGSGXXX,,R04
+M21,(generated),(generated),CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/PmtId/InstrId,M,Max 35,"Row number in the source file, so a user can find the row.",,,A-00012,,R13
+M22,PayRef,付款编号,CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/PmtId/EndToEndId,M,"Max 35, letters and digits","Copied unchanged. Comes back in pain.002 and the statement, so it is the key for matching.",HCSG20261230INV00012,SHHC20261230FK0007,HCSG20261230INV00012,"E01, E07, E11","R10, R16"
+M23,(generated),(generated),CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/PmtId/UETR,C,UUID version 4,For TT only: tracks the payment between banks.,,,2f513c13-f958-4f4b-ba8a-63f4d1f92f0c,,R04
+M24,Purpose,付款用途,CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/PmtTpInf/CtgyPurp/Prtry,C,Code,CNY to a beneficiary in China only: see sheet 'Code lists'.,GOODS,货物贸易,CGODDR,E06,R06
+M25,Amount,金额,CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/Amt/InstdAmt,M,Decimal,"Plain number, no thousands separators. Full-width digits are converted. JPY without decimals.",12500.00,１２，５００．００,12500.00,"E01, E02",R09
+M26,Ccy,币种,CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/Amt/InstdAmt/@Ccy,M,ISO 4217,Translated from Chinese for template B.,USD,美元,USD,"E01, E03","R01, R02"
+M27,Charges,费用承担,CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/ChrgBr,C,Code,"TT and RTGS only. OUR = DEBT, SHA = SHAR, BEN = CRED; empty = SHAR.",OUR,付款方,DEBT,E10,R02
+M28,BenefBankBIC,收款银行BIC,CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/CdtrAgt/FinInstnId/BICFI,M,"BIC, 8 or 11",8 characters are extended with XXX.,AAAASGSG,BBBBCNSH,AAAASGSGXXX,"E01, E04, W03","R01, R17"
+M29,BenefName,收款人英文名称,CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/Cdtr/Nm,M,"Max 140, bank character set","Cleaned (sheet 'Character rules'). Template B also has the Chinese name, which is not sent.",Müller & Söhne,SHANGHAI YUNFENG TRADING CO LTD,Muller and Sohne,"E01, E05, W02",R11
+M30,BenefCity,城市,CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/Cdtr/PstlAdr/TwnNm,C,Max 35,Mandatory for TT.,Osaka,Shanghai,Osaka,E09,R12
+M31,BenefCtry,国家,CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/Cdtr/PstlAdr/Ctry,C,"ISO 3166, 2 letters",Mandatory for TT. Translated from Chinese for template B.,JP,中国,CN,"E09, W03",R12
+M32,BenefAddr,收款人地址,CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/Cdtr/PstlAdr/AdrLine,O,Max 2 lines of 70,Street only. Town and country must not be repeated here.,1-2-3 Kitahama,88 Century Avenue,1-2-3 Kitahama,W02,R12
+M33,BenefAcct,收款人账号,CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/CdtrAcct/Id/Othr/Id,M,Max 34,Spaces and hyphens removed.,123-456789-0,6222 0012 3456,1234567890,E01,R01
+M34,InvoiceRef,发票号,CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/RmtInf/Ustrd,O,Max 140,Cleaned and cut at 140 characters (W02 when cut).,"INV 88123, 88124",发票 2026-118,"INV 88123, 88124",W02,R11

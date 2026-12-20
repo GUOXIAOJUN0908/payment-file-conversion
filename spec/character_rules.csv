@@ -1,0 +1,7 @@
+id,rule,example_in,example_out
+C1,Full-width letters and digits become normal ones.,１２３ＡＢＣ,123ABC
+C2,Accents are removed.,"Müller, Société","Muller, Societe"
+C3,& becomes 'and'.,Tan & Sons,Tan and Sons
+C4,"Allowed: A-Z a-z 0-9 / - ? : ( ) . , ' + and space. Any other character becomes a space; double spaces are joined.",Unit #05-01; Block B,Unit 05-01 Block B
+C5,"Chinese characters in the beneficiary name: the payment is held (E05). The Latin name must match the bank account, so it is never made up by a program.",上海云枫贸易有限公司,held
+C6,"Chinese characters in the address, town or invoice field are removed, with warning W02.",发票 2026-118,2026-118

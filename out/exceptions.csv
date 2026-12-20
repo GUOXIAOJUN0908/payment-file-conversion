@@ -1,0 +1,15 @@
+﻿row,pay_ref,code,level,meaning_en,meaning_zh
+A-00005,HCSG20261230INV00005,E02,Hold,Amount is not valid for the currency,金额不符合该币种的格式
+A-00009,HCSG20261230INV00009,E04,Hold,BIC is not valid,银行 BIC 格式错误
+A-00014,HCSG20261230INV00014,W02,Warning,Text was cleaned or cut,文字已清理或截断
+A-00018,HCSG/2026/018,E11,Hold,Payment reference has characters or a length that are not allowed,付款编号含有不允许的字符或超过长度
+A-00021,HCSG20261230INV00020,E07,Hold,Payment reference was already used,付款编号重复
+A-00027,HCSG20261230INV00027,E09,Hold,Town and country of the beneficiary are needed,必须填写收款人城市和国家
+A-00030,HCSG20261230INV00030,E13,Hold,Debit account has another currency,付款账户与付款币种不一致
+A-00033,HCSG20261230INV00033,E02,Hold,Amount is not valid for the currency,金额不符合该币种的格式
+A-00035,HCSG20261230INV00035,W01,Warning,Value date was moved,付款日期已顺延
+B-00003,SHHC20261230FK0003,E06,Hold,Purpose is needed for CNY payments to China,向中国付人民币必须填写付款用途
+B-00006,SHHC20261230FK0006,E05,Hold,Beneficiary name must be in Latin letters,收款人名称必须使用英文或拼音
+B-00008,SHHC20261230FK0008,W02,Warning,Text was cleaned or cut,文字已清理或截断
+B-00011,SHHC20261230FK0011,W01,Warning,Value date was moved,付款日期已顺延
+B-00013,SHHC20261230FK0013,E10,Hold,Charges code is not valid,费用承担方式填写错误

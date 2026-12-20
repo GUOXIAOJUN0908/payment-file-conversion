@@ -1,0 +1,7 @@
+id,source_path,target_column,rule,example_target,requirement
+S01,OrgnlGrpInfAndSts/OrgnlMsgId,message_id,Copied. Must be a file we sent.,HCSG202612301030A,R14
+S02,OrgnlPmtInfAndSts/TxInfAndSts/OrgnlEndToEndId,pay_ref,Copied.,HCSG20261230INV00012,R14
+S03,OrgnlPmtInfAndSts/TxInfAndSts/TxSts,status,"ACSP, ACCP or ACSC = Accepted; PDNG = Pending; RJCT = Rejected. Any other code is shown as Unknown.",Rejected,R14
+S04,OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Cd,reason_code,Copied; empty when accepted.,AC01,R14
+S05,(code list),"meaning_en, meaning_zh","From sheet 'Code lists'. An unknown code is shown as it is, with 'ask the bank'.",Account number is wrong,R14
+S06,(code list),"next_step_en, next_step_zh",From sheet 'Code lists'.,Correct the account and send again with a new reference,R14

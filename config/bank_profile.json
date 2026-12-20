@@ -1,0 +1,23 @@
+{
+  "note": "Simulated bank. Payment types, codes and the FAST limit follow published guides (see README). Cut-off times, lead days and accounts are invented.",
+  "bank_bic": "EXMPSGSGXXX",
+  "customer": {"name": "HARBOUR COMPONENTS PTE LTD", "id": "HCSG"},
+  "accounts": {
+    "0010001001": "SGD",
+    "0010002002": "USD",
+    "0010003003": "CNY",
+    "0010004004": "JPY"
+  },
+  "decimals": {"SGD": 2, "USD": 2, "CNY": 2, "JPY": 0},
+  "fast_limit": "200000.00",
+  "max_days_ahead": 60,
+  "rails": {
+    "GIRO": {"cutoff": "15:00", "lead_days": 0},
+    "FAST": {"cutoff": null, "lead_days": 0},
+    "RTGS": {"cutoff": "16:00", "lead_days": 0},
+    "TT-USD": {"cutoff": "17:00", "lead_days": 0},
+    "TT-CNY": {"cutoff": "15:00", "lead_days": 0},
+    "TT-JPY": {"cutoff": "11:00", "lead_days": 1},
+    "TT-SGD": {"cutoff": "16:00", "lead_days": 0}
+  }
+}

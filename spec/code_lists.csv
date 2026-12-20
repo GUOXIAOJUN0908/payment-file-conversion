@@ -1,0 +1,22 @@
+list,source_a,source_b,target,meaning
+currency,SGD,新加坡元,SGD,Singapore dollar
+currency,USD,美元,USD,US dollar
+currency,CNY,人民币,CNY,Renminbi
+currency,JPY,日元,JPY,Japanese yen
+country,SG,新加坡,SG,Singapore
+country,CN,中国,CN,China
+country,JP,日本,JP,Japan
+country,US,美国,US,United States
+country,DE,德国,DE,Germany
+country,HK,中国香港,HK,Hong Kong
+charges,OUR,付款方,DEBT,All charges paid by the payer
+charges,SHA,共同,SHAR,Shared
+charges,BEN,收款方,CRED,All charges paid by the beneficiary
+priority,NORMAL,否,NORMAL,Not urgent
+priority,URGENT,是,URGENT,Urgent
+purpose,GOODS,货物贸易,CGODDR,Cross-border goods trade
+purpose,SERVICE,服务贸易,CSTRDR,Cross-border service trade
+purpose,CAPITAL,资本项下,CCTFDR,Cross-border capital transfer
+purpose,OTHER_CURRENT,其他经常项目,COCADR,Other current account transaction
+purpose,DONATION,慈善捐款,CCDNDR,Charity donation
+purpose,SALARY,工资,SALA,Payroll in SGD

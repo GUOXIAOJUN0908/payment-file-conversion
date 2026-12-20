@@ -1,0 +1,20 @@
+id,priority,requirement,acceptance
+R01,Must,"Accept the ERP payment export (CSV, English headers).",Every field in mapping sheet A is read; unknown or missing columns stop the file.
+R02,Must,"Accept the Shanghai office's payment template (CSV, Chinese headers and values).","Every field in mapping sheet B is read; Chinese codes for currency, country, charges and purpose are translated."
+R03,Must,Check count and total in the trailer before converting a file.,A file with a wrong count or total, or with an amount that is not a number, is stopped as a whole, because the total cannot be trusted.
+R04,Must,Produce one pain.001.001.09 file per source file.,The file is valid against the published schema; count and total in the XML equal the accepted payments.
+R05,Must,"Choose the payment type: GIRO, FAST, RTGS or telegraphic transfer (TT).","SGD to a Singapore bank: normal goes by GIRO, urgent by FAST up to SGD 200,000 and by RTGS above. Everything else is a TT."
+R06,Must,Require a purpose code for CNY payments to China.,"Payment without a valid purpose is held with E06; with one, the code is in CtgyPurp/Prtry."
+R07,Must,Use a valid value date for the currency.,"A date that is a weekend or holiday in Singapore or in the currency's home country moves to the next good day, and the user is told (W01)."
+R08,Must,Apply cut-off times and lead days.,After cut-off the payment starts on the next good day; JPY is sent one good day before the value date.
+R09,Must,Check amounts against the currency.,"JPY has no decimals, the others two at most; zero and negative amounts are held."
+R10,Must,Stop duplicate payments.,A reference already used in this file or in an earlier file is held with E07.
+R11,Must,Send only characters the bank accepts.,"Accents are removed, & becomes 'and', other characters become a space (W02). A beneficiary name in Chinese only is held with E05."
+R12,Must,Require town and country of the beneficiary for a TT.,Missing town or country is held with E09.
+R13,Must,One bad payment must not stop the others.,Held payments go to an exception list with a reason in English and Chinese; the rest are sent.
+R14,Must,Show the bank's answer (pain.002) in a form users can act on.,"Each rejected payment is listed with the bank's reason code, its meaning and the next step, in English and Chinese."
+R15,Must,Convert the bank statement (camt.053) to MT940 for the ERP.,Opening balance plus entries equals closing balance in every message; every entry appears once.
+R16,Must,Keep the full payment reference in the MT940.,"The ERP can match every payment, although field 61 holds only 16 characters."
+R17,Should,Warn when the beneficiary's country and the bank's country differ.,Payment is sent with warning W03 for a manual check.
+R18,Should,Record which field came from where.,"Every element in the pain.001 output has a row in the mapping sheet, checked by a test."
+R19,Won't (phase 2),Payments where the debit account has another currency.,Held with E13.

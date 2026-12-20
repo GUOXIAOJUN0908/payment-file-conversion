@@ -1,0 +1,9 @@
+id,rule,example
+V1,The date in the source file is the day the beneficiary should have the money (value date).,2026-12-31
+V2,"A good day is Monday to Friday, with no holiday in Singapore and none in the currency's home country (USD: US, CNY: China, JPY: Japan).",CNY: 5 to 14 February 2027 are not good days; 15 February is
+V3,"A date that is not a good day moves to the next good day, with warning W01.",JPY 31 December 2026 moves to 4 January 2027
+V4,"China's make-up working days fall on weekends. Singapore is closed then, so they are not good days.",Sunday 31 January 2027 moves to Monday 1 February
+V5,"Lead days: the execution date is this many good days before the value date (JPY 1, others 0).",JPY value 4 January 2027 is sent on 30 December 2026
+V6,A payment that arrives after the cut-off time cannot start before the next good day. At the exact cut-off time it is still in time.,USD at 17:00 goes today; at 17:01 the next good day
+V7,"FAST runs all day and every day: no cut-off, no holidays.",FAST on Saturday 2 January 2027 is not moved
+V8,"A date in the past, or more than 60 days ahead, is held (E12).","Submitted 30 December 2026, date 29 December 2026"

@@ -1,0 +1,4 @@
+.venv/
+schemas/*.xsd
+__pycache__/
+.pytest_cache/

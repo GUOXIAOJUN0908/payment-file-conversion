@@ -1,0 +1,1142 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.09">
+  <CstmrCdtTrfInitn>
+    <GrpHdr>
+      <MsgId>HCSG202612301030A</MsgId>
+      <CreDtTm>2026-12-30T10:30:00</CreDtTm>
+      <NbOfTxs>29</NbOfTxs>
+      <CtrlSum>2409918.30</CtrlSum>
+      <InitgPty>
+        <Nm>HARBOUR COMPONENTS PTE LTD</Nm>
+        <Id>
+          <OrgId>
+            <Othr>
+              <Id>HCSG</Id>
+            </Othr>
+          </OrgId>
+        </Id>
+      </InitgPty>
+    </GrpHdr>
+    <PmtInf>
+      <PmtInfId>HCSG202612301030A-001</PmtInfId>
+      <PmtMtd>TRF</PmtMtd>
+      <BtchBookg>false</BtchBookg>
+      <NbOfTxs>2</NbOfTxs>
+      <CtrlSum>41871.42</CtrlSum>
+      <PmtTpInf>
+        <SvcLvl>
+          <Cd>URNS</Cd>
+        </SvcLvl>
+        <CtgyPurp>
+          <Prtry>OTHR</Prtry>
+        </CtgyPurp>
+      </PmtTpInf>
+      <ReqdExctnDt>
+        <Dt>2026-12-30</Dt>
+      </ReqdExctnDt>
+      <Dbtr>
+        <Nm>HARBOUR COMPONENTS PTE LTD</Nm>
+      </Dbtr>
+      <DbtrAcct>
+        <Id>
+          <Othr>
+            <Id>0010001001</Id>
+          </Othr>
+        </Id>
+        <Ccy>SGD</Ccy>
+      </DbtrAcct>
+      <DbtrAgt>
+        <FinInstnId>
+          <BICFI>EXMPSGSGXXX</BICFI>
+        </FinInstnId>
+      </DbtrAgt>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00011</InstrId>
+          <EndToEndId>HCSG20261230INV00011</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">23535.85</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>FFFFSGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Keppel Crest Logistics Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>8 Tuas Avenue 3</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>665622237</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88111</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00015</InstrId>
+          <EndToEndId>HCSG20261230INV00015</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">18335.57</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>FFFFSGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Straits Testing Lab Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>5 Science Park Drive</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>182325179</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88115</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+    </PmtInf>
+    <PmtInf>
+      <PmtInfId>HCSG202612301030A-002</PmtInfId>
+      <PmtMtd>TRF</PmtMtd>
+      <BtchBookg>false</BtchBookg>
+      <NbOfTxs>11</NbOfTxs>
+      <CtrlSum>228059.64</CtrlSum>
+      <PmtTpInf>
+        <CtgyPurp>
+          <Prtry>OTHR</Prtry>
+        </CtgyPurp>
+      </PmtTpInf>
+      <ReqdExctnDt>
+        <Dt>2026-12-30</Dt>
+      </ReqdExctnDt>
+      <Dbtr>
+        <Nm>HARBOUR COMPONENTS PTE LTD</Nm>
+      </Dbtr>
+      <DbtrAcct>
+        <Id>
+          <Othr>
+            <Id>0010001001</Id>
+          </Othr>
+        </Id>
+        <Ccy>SGD</Ccy>
+      </DbtrAcct>
+      <DbtrAgt>
+        <FinInstnId>
+          <BICFI>EXMPSGSGXXX</BICFI>
+        </FinInstnId>
+      </DbtrAgt>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00001</InstrId>
+          <EndToEndId>HCSG20261230INV00001</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">14268.97</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>FFFFSGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Keppel Crest Logistics Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>8 Tuas Avenue 3</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>494389492</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88101</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00002</InstrId>
+          <EndToEndId>HCSG20261230INV00002</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">1446.83</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>AAAASGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Keppel Crest Logistics Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>8 Tuas Avenue 3</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>301889901</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88102</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00003</InstrId>
+          <EndToEndId>HCSG20261230INV00003</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">25268.46</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>AAAASGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Merlion Tools Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>21 Ubi Road 1</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>267572952</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88103</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00004</InstrId>
+          <EndToEndId>HCSG20261230INV00004</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">33167.48</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>AAAASGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Merlion Tools Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>21 Ubi Road 1</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>941248489</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88104</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00006</InstrId>
+          <EndToEndId>HCSG20261230INV00006</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">34016.62</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>FFFFSGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Orchid Office Supplies Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>33 Bendemeer Road</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>516788966</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88106</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00007</InstrId>
+          <EndToEndId>HCSG20261230INV00007</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">30317.22</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>AAAASGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Keppel Crest Logistics Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>8 Tuas Avenue 3</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>779638448</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88107</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00008</InstrId>
+          <EndToEndId>HCSG20261230INV00008</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">14047.03</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>AAAASGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Keppel Crest Logistics Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>8 Tuas Avenue 3</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>491423988</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88108</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00010</InstrId>
+          <EndToEndId>HCSG20261230INV00010</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">20888.30</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>FFFFSGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Raffles Cleaning Services Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>2 Kallang Way</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>316954827</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88110</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00013</InstrId>
+          <EndToEndId>HCSG20261230INV00013</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">10837.91</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>FFFFSGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Orchid Office Supplies Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>33 Bendemeer Road</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>234653747</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88113</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00014</InstrId>
+          <EndToEndId>HCSG20261230INV00014</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">22781.57</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>AAAASGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Muller and Sohne GmbH</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>21 Ubi Road 1</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>774627351</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88114</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00016</InstrId>
+          <EndToEndId>HCSG20261230INV00016</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">21019.25</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>AAAASGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Orchid Office Supplies Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>33 Bendemeer Road</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>134119198</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88116</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+    </PmtInf>
+    <PmtInf>
+      <PmtInfId>HCSG202612301030A-003</PmtInfId>
+      <PmtMtd>TRF</PmtMtd>
+      <BtchBookg>false</BtchBookg>
+      <NbOfTxs>3</NbOfTxs>
+      <CtrlSum>17367.81</CtrlSum>
+      <PmtTpInf>
+        <CtgyPurp>
+          <Cd>SALA</Cd>
+        </CtgyPurp>
+      </PmtTpInf>
+      <ReqdExctnDt>
+        <Dt>2026-12-30</Dt>
+      </ReqdExctnDt>
+      <Dbtr>
+        <Nm>HARBOUR COMPONENTS PTE LTD</Nm>
+      </Dbtr>
+      <DbtrAcct>
+        <Id>
+          <Othr>
+            <Id>0010001001</Id>
+          </Othr>
+        </Id>
+        <Ccy>SGD</Ccy>
+      </DbtrAcct>
+      <DbtrAgt>
+        <FinInstnId>
+          <BICFI>EXMPSGSGXXX</BICFI>
+        </FinInstnId>
+      </DbtrAgt>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00017</InstrId>
+          <EndToEndId>HCSG20261230INV00017</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">6052.20</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>AAAASGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Tan Wei Ling</Nm>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>553527588</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>DEC 2026 PAYROLL</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00019</InstrId>
+          <EndToEndId>HCSG20261230INV00019</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">5379.25</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>AAAASGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Priya Nair</Nm>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>989437572</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>DEC 2026 PAYROLL</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00020</InstrId>
+          <EndToEndId>HCSG20261230INV00020</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">5936.36</InstdAmt>
+        </Amt>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>AAAASGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Lim Jun Hao</Nm>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>277397695</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>DEC 2026 PAYROLL</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+    </PmtInf>
+    <PmtInf>
+      <PmtInfId>HCSG202612301030A-004</PmtInfId>
+      <PmtMtd>TRF</PmtMtd>
+      <BtchBookg>false</BtchBookg>
+      <NbOfTxs>1</NbOfTxs>
+      <CtrlSum>268400.00</CtrlSum>
+      <PmtTpInf>
+        <InstrPrty>HIGH</InstrPrty>
+        <SvcLvl>
+          <Cd>URGP</Cd>
+        </SvcLvl>
+        <CtgyPurp>
+          <Prtry>OTHR</Prtry>
+        </CtgyPurp>
+      </PmtTpInf>
+      <ReqdExctnDt>
+        <Dt>2026-12-30</Dt>
+      </ReqdExctnDt>
+      <Dbtr>
+        <Nm>HARBOUR COMPONENTS PTE LTD</Nm>
+      </Dbtr>
+      <DbtrAcct>
+        <Id>
+          <Othr>
+            <Id>0010001001</Id>
+          </Othr>
+        </Id>
+        <Ccy>SGD</Ccy>
+      </DbtrAcct>
+      <DbtrAgt>
+        <FinInstnId>
+          <BICFI>EXMPSGSGXXX</BICFI>
+        </FinInstnId>
+      </DbtrAgt>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00012</InstrId>
+          <EndToEndId>HCSG20261230INV00012</EndToEndId>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="SGD">268400.00</InstdAmt>
+        </Amt>
+        <ChrgBr>SHAR</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>FFFFSGSGXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Merlion Tools Pte Ltd</Nm>
+          <PstlAdr>
+            <TwnNm>Singapore</TwnNm>
+            <Ctry>SG</Ctry>
+            <AdrLine>21 Ubi Road 1</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>135577926</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88112</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+    </PmtInf>
+    <PmtInf>
+      <PmtInfId>HCSG202612301030A-005</PmtInfId>
+      <PmtMtd>TRF</PmtMtd>
+      <BtchBookg>false</BtchBookg>
+      <NbOfTxs>8</NbOfTxs>
+      <CtrlSum>297219.43</CtrlSum>
+      <ReqdExctnDt>
+        <Dt>2026-12-30</Dt>
+      </ReqdExctnDt>
+      <Dbtr>
+        <Nm>HARBOUR COMPONENTS PTE LTD</Nm>
+      </Dbtr>
+      <DbtrAcct>
+        <Id>
+          <Othr>
+            <Id>0010002002</Id>
+          </Othr>
+        </Id>
+        <Ccy>USD</Ccy>
+      </DbtrAcct>
+      <DbtrAgt>
+        <FinInstnId>
+          <BICFI>EXMPSGSGXXX</BICFI>
+        </FinInstnId>
+      </DbtrAgt>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00022</InstrId>
+          <EndToEndId>HCSG20261230INV00022</EndToEndId>
+          <UETR>2f513c13-f958-4f4b-ba8a-63f4d1f92f0c</UETR>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="USD">17194.93</InstdAmt>
+        </Amt>
+        <ChrgBr>SHAR</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>DDDDUS33XXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Lakeshore Bearings Inc</Nm>
+          <PstlAdr>
+            <TwnNm>Chicago</TwnNm>
+            <Ctry>US</Ctry>
+            <AdrLine>400 W Adams Street</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>619973342</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88122</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00023</InstrId>
+          <EndToEndId>HCSG20261230INV00023</EndToEndId>
+          <UETR>dbcb9f7d-6ad8-4161-aa54-7bb1841864e6</UETR>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="USD">49308.14</InstdAmt>
+        </Amt>
+        <ChrgBr>DEBT</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>DDDDUS33XXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Bayview Sensors LLC</Nm>
+          <PstlAdr>
+            <TwnNm>Oakland</TwnNm>
+            <Ctry>US</Ctry>
+            <AdrLine>55 Harrison Street</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>361356558</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88123</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00024</InstrId>
+          <EndToEndId>HCSG20261230INV00024</EndToEndId>
+          <UETR>5201341c-0a3b-4e40-9a29-c0e8ab517b48</UETR>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="USD">51061.91</InstdAmt>
+        </Amt>
+        <ChrgBr>SHAR</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>DDDDUS33XXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Bayview Sensors LLC</Nm>
+          <PstlAdr>
+            <TwnNm>Oakland</TwnNm>
+            <Ctry>US</Ctry>
+            <AdrLine>55 Harrison Street</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>774109904</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88124</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00025</InstrId>
+          <EndToEndId>HCSG20261230INV00025</EndToEndId>
+          <UETR>5052a797-8b65-4682-bd48-082aaa0eb4b9</UETR>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="USD">30066.85</InstdAmt>
+        </Amt>
+        <ChrgBr>DEBT</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>DDDDUS33XXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Lakeshore Bearings Inc</Nm>
+          <PstlAdr>
+            <TwnNm>Chicago</TwnNm>
+            <Ctry>US</Ctry>
+            <AdrLine>400 W Adams Street</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>881242418</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88125</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00026</InstrId>
+          <EndToEndId>HCSG20261230INV00026</EndToEndId>
+          <UETR>e98f534a-6c94-4a0c-b269-750f7a6152f3</UETR>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="USD">51338.87</InstdAmt>
+        </Amt>
+        <ChrgBr>SHAR</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>DDDDUS33XXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Lakeshore Bearings Inc</Nm>
+          <PstlAdr>
+            <TwnNm>Chicago</TwnNm>
+            <Ctry>US</Ctry>
+            <AdrLine>400 W Adams Street</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>613841762</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88126</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00028</InstrId>
+          <EndToEndId>HCSG20261230INV00028</EndToEndId>
+          <UETR>107f028c-5009-48c1-9f92-9a3ef19f87d1</UETR>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="USD">31934.10</InstdAmt>
+        </Amt>
+        <ChrgBr>SHAR</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>DDDDUS33XXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Bayview Sensors LLC</Nm>
+          <PstlAdr>
+            <TwnNm>Oakland</TwnNm>
+            <Ctry>US</Ctry>
+            <AdrLine>55 Harrison Street</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>697413757</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88128</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00029</InstrId>
+          <EndToEndId>HCSG20261230INV00029</EndToEndId>
+          <UETR>8972c3c7-1c24-41ec-8adb-8ba4e1c64eb9</UETR>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="USD">41455.31</InstdAmt>
+        </Amt>
+        <ChrgBr>SHAR</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>DDDDUS33XXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Bayview Sensors LLC</Nm>
+          <PstlAdr>
+            <TwnNm>Oakland</TwnNm>
+            <Ctry>US</Ctry>
+            <AdrLine>55 Harrison Street</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>841714523</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88129</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00031</InstrId>
+          <EndToEndId>HCSG20261230INV00031</EndToEndId>
+          <UETR>55f71809-3eab-4f9c-af50-aee04e5dab8a</UETR>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="USD">24859.32</InstdAmt>
+        </Amt>
+        <ChrgBr>DEBT</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>DDDDUS33XXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Lakeshore Bearings Inc</Nm>
+          <PstlAdr>
+            <TwnNm>Chicago</TwnNm>
+            <Ctry>US</Ctry>
+            <AdrLine>400 W Adams Street</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>922643528</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88131</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+    </PmtInf>
+    <PmtInf>
+      <PmtInfId>HCSG202612301030A-006</PmtInfId>
+      <PmtMtd>TRF</PmtMtd>
+      <BtchBookg>false</BtchBookg>
+      <NbOfTxs>4</NbOfTxs>
+      <CtrlSum>1557000</CtrlSum>
+      <ReqdExctnDt>
+        <Dt>2026-12-30</Dt>
+      </ReqdExctnDt>
+      <Dbtr>
+        <Nm>HARBOUR COMPONENTS PTE LTD</Nm>
+      </Dbtr>
+      <DbtrAcct>
+        <Id>
+          <Othr>
+            <Id>0010004004</Id>
+          </Othr>
+        </Id>
+        <Ccy>JPY</Ccy>
+      </DbtrAcct>
+      <DbtrAgt>
+        <FinInstnId>
+          <BICFI>EXMPSGSGXXX</BICFI>
+        </FinInstnId>
+      </DbtrAgt>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00032</InstrId>
+          <EndToEndId>HCSG20261230INV00032</EndToEndId>
+          <UETR>b673037a-651d-4488-805d-5873a0566fe2</UETR>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="JPY">364000</InstdAmt>
+        </Amt>
+        <ChrgBr>SHAR</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>CCCCJPJTXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Minato Kikai KK</Nm>
+          <PstlAdr>
+            <TwnNm>Tokyo</TwnNm>
+            <Ctry>JP</Ctry>
+            <AdrLine>4-5-6 Shiba</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>153924953</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88132</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00034</InstrId>
+          <EndToEndId>HCSG20261230INV00034</EndToEndId>
+          <UETR>df5ec762-20e1-4bff-9f76-17fbc49caf6a</UETR>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="JPY">394000</InstdAmt>
+        </Amt>
+        <ChrgBr>SHAR</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>CCCCJPJTXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Minato Kikai KK</Nm>
+          <PstlAdr>
+            <TwnNm>Tokyo</TwnNm>
+            <Ctry>JP</Ctry>
+            <AdrLine>4-5-6 Shiba</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>963591269</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88134</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00035</InstrId>
+          <EndToEndId>HCSG20261230INV00035</EndToEndId>
+          <UETR>3d76a4d5-8d05-4aec-be0f-21c885467141</UETR>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="JPY">630000</InstdAmt>
+        </Amt>
+        <ChrgBr>SHAR</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>CCCCJPJTXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Minato Kikai KK</Nm>
+          <PstlAdr>
+            <TwnNm>Tokyo</TwnNm>
+            <Ctry>JP</Ctry>
+            <AdrLine>4-5-6 Shiba</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>951112278</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88135</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>A-00036</InstrId>
+          <EndToEndId>HCSG20261230INV00036</EndToEndId>
+          <UETR>bdf05590-a7d4-4ee8-bbc1-339f4a22142d</UETR>
+        </PmtId>
+        <Amt>
+          <InstdAmt Ccy="JPY">169000</InstdAmt>
+        </Amt>
+        <ChrgBr>SHAR</ChrgBr>
+        <CdtrAgt>
+          <FinInstnId>
+            <BICFI>CCCCJPJTXXX</BICFI>
+          </FinInstnId>
+        </CdtrAgt>
+        <Cdtr>
+          <Nm>Minato Kikai KK</Nm>
+          <PstlAdr>
+            <TwnNm>Tokyo</TwnNm>
+            <Ctry>JP</Ctry>
+            <AdrLine>4-5-6 Shiba</AdrLine>
+          </PstlAdr>
+        </Cdtr>
+        <CdtrAcct>
+          <Id>
+            <Othr>
+              <Id>745611274</Id>
+            </Othr>
+          </Id>
+        </CdtrAcct>
+        <RmtInf>
+          <Ustrd>INV 88136</Ustrd>
+        </RmtInf>
+      </CdtTrfTxInf>
+    </PmtInf>
+  </CstmrCdtTrfInitn>
+</Document>

@@ -1,0 +1,7 @@
+code,meaning_en,meaning_zh,next_step_en,next_step_zh
+AC01,Account number is wrong,收款账号错误,Check the account with the beneficiary and send again with a new reference,向收款人核对账号，用新的付款编号重新提交
+AC04,Account is closed,收款账户已销户,Ask the beneficiary for a new account,请收款人提供新的账户
+AM04,Not enough money in the debit account,付款账户余额不足,"Fund the account, then send again with a new reference",补足余额后，用新的付款编号重新提交
+BE04,Beneficiary address is missing or incomplete,收款人地址缺失或不完整,Add town and country,补充城市和国家
+RC01,Bank identifier (BIC) is wrong,收款银行 BIC 错误,Check the BIC with the beneficiary,向收款人核对银行 BIC
+RR04,Regulatory reason,监管原因,Contact the bank; documents may be needed,联系银行，可能需要补充材料

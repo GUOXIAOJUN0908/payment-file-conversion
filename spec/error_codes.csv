@@ -1,0 +1,19 @@
+code,level,meaning_en,meaning_zh
+E01,Hold,Mandatory field is empty,必填项为空
+E02,Hold,Amount is not valid for the currency,金额不符合该币种的格式
+E03,Hold,Currency is not supported,不支持该币种
+E04,Hold,BIC is not valid,银行 BIC 格式错误
+E05,Hold,Beneficiary name must be in Latin letters,收款人名称必须使用英文或拼音
+E06,Hold,Purpose is needed for CNY payments to China,向中国付人民币必须填写付款用途
+E07,Hold,Payment reference was already used,付款编号重复
+E08,Hold,Debit account is not known,付款账号不存在
+E09,Hold,Town and country of the beneficiary are needed,必须填写收款人城市和国家
+E10,Hold,Charges code is not valid,费用承担方式填写错误
+E11,Hold,Payment reference has characters or a length that are not allowed,付款编号含有不允许的字符或超过长度
+E12,Hold,"Value date is not valid, is in the past or is too far ahead",付款日期无效、已过去或太远
+E13,Hold,Debit account has another currency,付款账户与付款币种不一致
+E14,Stop file,Count or total cannot be confirmed,文件的笔数或总金额无法核对一致
+E15,Stop file,Columns are missing or not known,文件列缺失或无法识别
+W01,Warning,Value date was moved,付款日期已顺延
+W02,Warning,Text was cleaned or cut,文字已清理或截断
+W03,Warning,Beneficiary and bank are in different countries,收款人与收款银行不在同一国家
